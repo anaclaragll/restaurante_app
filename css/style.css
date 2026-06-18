@@ -1,0 +1,85 @@
+/* Adicione seu CSS personalizado aqui */
+/* Estilos Personalizados - Restaurante App */
+
+:root {
+    --primary-color: #e67e22; /* Laranja cenoura/comida */
+    --secondary-color: #2c3e50; /* Azul escuro elegante */
+    --accent-color: #27ae60; /* Verde para botões de sucesso */
+}
+
+body {
+    background-color: #f4f7f6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Customização da Barra de Navegação */
+.navbar {
+    background-color: var(--secondary-color) !important;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: var(--primary-color) !important;
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--primary-color) !important;
+}
+
+/* Estilo dos Cards e Containers */
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    margin-top: 40px !important;
+    margin-bottom: 40px;
+}
+
+/* Estilo das Tabelas */
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+/* Botões Personalizados */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: #d35400;
+    border-color: #d35400;
+}
+
+/* Títulos */
+h2 {
+    color: var(--secondary-color);
+    font-weight: 700;
+    margin-bottom: 25px;
+    border-bottom: 3px solid var(--primary-color);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Estilo para o Jumbotron da Home */
+.jumbotron {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80' );
+    background-size: cover;
+    color: white;
+    border-radius: 15px;
+    padding: 60px 30px;
+}

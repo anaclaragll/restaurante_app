@@ -1,0 +1,233 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║        SISTEMA DE GERENCIAMENTO DE RESTAURANTE - GUIA DE INSTALAÇÃO       ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+PASSO 1: PREPARAR O BANCO DE DADOS
+═══════════════════════════════════════════════════════════════════════════
+
+1. Abra o XAMPP Control Panel
+2. Inicie o Apache e MySQL
+3. Abra o phpMyAdmin (http://localhost/phpmyadmin)
+4. Clique em "Novo" ou "Create new database"
+5. Digite "restaurante" como nome do banco de dados
+6. Clique em "Criar"
+7. Selecione o banco de dados "restaurante"
+8. Clique na aba "Importar"
+9. Clique em "Escolher arquivo" e selecione "bd_restaurante.sql"
+10. Clique em "Executar"
+
+Pronto! O banco de dados foi criado com todas as tabelas.
+
+
+PASSO 2: COPIAR OS ARQUIVOS DO PROJETO
+═══════════════════════════════════════════════════════════════════════════
+
+1. Localize a pasta "htdocs" do XAMPP:
+   - Windows: C:\xampp\htdocs
+   - Linux: /opt/lampp/htdocs
+   - Mac: /Applications/XAMPP/htdocs
+
+2. Copie a pasta "restaurante_app" para dentro de "htdocs"
+
+3. A estrutura deve ficar assim:
+   htdocs/
+   └── restaurante_app/
+       ├── admin/
+       ├── config/
+       ├── css/
+       ├── includes/
+       ├── js/
+       ├── index.php
+       ├── README.md
+       └── bd_restaurante.sql
+
+
+PASSO 3: ACESSAR O SISTEMA
+═══════════════════════════════════════════════════════════════════════════
+
+1. Abra seu navegador web
+2. Digite a URL: http://localhost/restaurante_app
+3. Você verá a página inicial do sistema
+
+Pronto! O sistema está funcionando!
+
+
+DADOS DE TESTE
+═══════════════════════════════════════════════════════════════════════════
+
+O banco de dados já vem com dados de teste:
+
+Usuários:
+- Usuário: admin     Senha: 123
+- Usuário: garcom    Senha: 123
+
+Clientes:
+- Ana (99999-1111)
+- Carlos (98888-2222)
+
+Garçons:
+- João
+- Pedro
+
+Mesas:
+- Mesa 1 (capacidade: 4 pessoas)
+- Mesa 2 (capacidade: 6 pessoas)
+
+Pratos:
+- Pizza (R$ 50,00)
+- Refrigerante (R$ 8,00)
+
+Pedidos:
+- Alguns pedidos de teste já cadastrados
+
+
+ESTRUTURA DO PROJETO
+═══════════════════════════════════════════════════════════════════════════
+
+config/
+  └── config.php          → Configurações de conexão com banco de dados
+
+includes/
+  ├── header.php          → Menu de navegação (incluído em todas as páginas)
+  └── footer.php          → Rodapé (incluído em todas as páginas)
+
+admin/
+  ├── clientes.*          → Gerenciar clientes
+  ├── despesas.*          → Gerenciar despesas
+  ├── funcionarios.*      → Gerenciar funcionários
+  ├── garcons.*           → Gerenciar garçons
+  ├── mesas.*             → Gerenciar mesas
+  ├── pratos.*            → Gerenciar pratos
+  ├── pedidos.*           → Gerenciar pedidos
+  ├── usuarios.*          → Gerenciar usuários
+  ├── estoque.*           → Gerenciar estoque
+  └── pedido_prato.*      → Gerenciar itens de pedido
+
+css/
+  └── style.css           → Estilos CSS personalizados
+
+js/
+  └── script.js           → Scripts JavaScript
+
+index.php                 → Página inicial do sistema
+
+
+COMO USAR O SISTEMA
+═══════════════════════════════════════════════════════════════════════════
+
+1. LISTAR: Clique em um item do menu para ver a lista
+
+2. ADICIONAR: Clique no botão "Adicionar Novo..." para criar um novo item
+
+3. EDITAR: Clique no botão "Editar" na linha do item que deseja modificar
+
+4. DELETAR: Clique no botão "Excluir" para remover um item
+
+
+OPERAÇÕES DISPONÍVEIS
+═══════════════════════════════════════════════════════════════════════════
+
+✓ Clientes
+  - Adicionar novo cliente
+  - Editar informações do cliente
+  - Deletar cliente
+  - Listar todos os clientes
+
+✓ Despesas
+  - Registrar nova despesa
+  - Editar despesa existente
+  - Deletar despesa
+  - Categorizar despesas
+
+✓ Funcionários
+  - Cadastrar funcionário
+  - Editar dados do funcionário
+  - Deletar funcionário
+  - Gerenciar salários
+
+✓ Garçons
+  - Adicionar garçom
+  - Editar informações
+  - Deletar garçom
+
+✓ Mesas
+  - Criar mesa
+  - Editar número e capacidade
+  - Deletar mesa
+
+✓ Pratos
+  - Adicionar prato ao cardápio
+  - Editar preço e nome
+  - Deletar prato
+
+✓ Pedidos
+  - Criar novo pedido
+  - Associar cliente, mesa e garçom
+  - Editar status do pedido
+  - Deletar pedido
+
+✓ Usuários
+  - Criar usuário (Admin ou Garçom)
+  - Editar usuário
+  - Deletar usuário
+
+✓ Estoque
+  - Registrar quantidade de pratos
+  - Atualizar quantidade
+  - Deletar item do estoque
+
+✓ Itens de Pedido
+  - Adicionar prato a um pedido
+  - Editar quantidade
+  - Deletar item do pedido
+
+
+TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════════════════
+
+PROBLEMA: "Erro ao conectar com o banco de dados"
+SOLUÇÃO:
+1. Verifique se MySQL está rodando (verde no XAMPP)
+2. Abra phpMyAdmin e confirme que o banco "restaurante" existe
+3. Edite config/config.php e verifique as credenciais
+
+PROBLEMA: "Página não encontrada (404)"
+SOLUÇÃO:
+1. Verifique se a pasta "restaurante_app" está em "htdocs"
+2. Verifique a URL: http://localhost/restaurante_app
+3. Reinicie o Apache no XAMPP
+
+PROBLEMA: "Não consigo deletar um item"
+SOLUÇÃO:
+1. Pode haver relacionamentos com outras tabelas
+2. Delete primeiro os itens relacionados
+3. Depois tente deletar o item novamente
+
+PROBLEMA: "Erro ao fazer upload ou salvar dados"
+SOLUÇÃO:
+1. Verifique as permissões da pasta "restaurante_app"
+2. Certifique-se de que todos os campos obrigatórios estão preenchidos
+3. Verifique o console do navegador para mensagens de erro
+
+
+PRÓXIMOS PASSOS
+═══════════════════════════════════════════════════════════════════════════
+
+1. Explore todas as funcionalidades do sistema
+2. Adicione seus próprios dados
+3. Customize o design editando css/style.css
+4. Implemente autenticação com login
+5. Adicione mais funcionalidades conforme necessário
+
+
+SUPORTE
+═══════════════════════════════════════════════════════════════════════════
+
+Para dúvidas sobre PHP e MySQL, consulte:
+- Documentação PHP: https://www.php.net/docs.php
+- Documentação MySQL: https://dev.mysql.com/doc/
+- XAMPP: https://www.apachefriends.org/
+
+═══════════════════════════════════════════════════════════════════════════
+Desenvolvido para fins educacionais com PHP e MySQL
+═══════════════════════════════════════════════════════════════════════════
